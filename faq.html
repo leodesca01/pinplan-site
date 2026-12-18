@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FAQ — PinPlan</title>
+<meta name="description" content="Questions about PinPlan: devices, iCloud, privacy, AI agents and the MCP server, sharing projects, the beta.">
+<link rel="canonical" href="https://pinplan.it/faq">
+<link rel="alternate" hreflang="de" href="https://pinplan.it/de/faq">
+<link rel="alternate" hreflang="en" href="https://pinplan.it/faq">
+<link rel="alternate" hreflang="es" href="https://pinplan.it/es/faq">
+<link rel="alternate" hreflang="fr" href="https://pinplan.it/fr/faq">
+<link rel="alternate" hreflang="it" href="https://pinplan.it/it/faq">
+<link rel="alternate" hreflang="x-default" href="https://pinplan.it/faq">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PinPlan">
+<meta property="og:title" content="FAQ — PinPlan">
+<meta property="og:description" content="Questions about PinPlan: devices, iCloud, privacy, AI agents and the MCP server, sharing projects, the beta.">
+<meta property="og:url" content="https://pinplan.it/faq">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:image" content="https://pinplan.it/assets/social/preview-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PinPlan — photos and notes on the floor plan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FAQ — PinPlan">
+<meta name="twitter:description" content="Questions about PinPlan: devices, iCloud, privacy, AI agents and the MCP server, sharing projects, the beta.">
+<meta name="twitter:image" content="https://pinplan.it/assets/social/preview-en.png">
+<meta name="twitter:image:alt" content="PinPlan — photos and notes on the floor plan">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://pinplan.it/#app", "name": "PinPlan", "description": "Photos, videos and notes from every visit in one place, right on the floor plan. Then ask your AI agent for the report. Native on iPhone, iPad and Mac, synced through your own iCloud.", "url": "https://pinplan.it/", "image": "https://pinplan.it/assets/icon.png", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS 27, iPadOS 27, macOS 27", "author": {"@type": "Person", "name": "Giuseppe Frigiola"}}]}</script>
+<script>
+document.documentElement.classList.add("js");
+(function () {
+  var asked = (new URLSearchParams(location.search).get("lang") || "").slice(0, 2).toLowerCase();
+  if (["de","es","fr","it"].indexOf(asked) >= 0) location.replace(asked + "/faq" + location.hash);
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><picture><source srcset="assets/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/icon.png" alt="" width="30" height="30"></picture>PinPlan<span class="tag">beta</span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="navlink" href="faq" aria-current="page">FAQ</a>
+      <a class="navlink" href="changelog"><span>Changelog</span></a>
+      <div class="lang-pick">
+        <button class="lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><span class="lang-name" data-code="EN">English</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="lang-menu" id="lang-menu" role="menu" hidden>
+          <a role="menuitem" href="de/faq" hreflang="de" lang="de">Deutsch</a>
+          <a role="menuitem" href="faq" hreflang="en" lang="en" aria-current="true">English</a>
+          <a role="menuitem" href="es/faq" hreflang="es" lang="es">Español</a>
+          <a role="menuitem" href="fr/faq" hreflang="fr" lang="fr">Français</a>
+          <a role="menuitem" href="it/faq" hreflang="it" lang="it">Italiano</a>
+        </div>
+      </div>
+      <div class="download">
+        <button class="store-badge" type="button" aria-expanded="false" aria-controls="dl-nav"><img src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store" width="120" height="40"></button>
+        <div class="download-note" id="dl-nav" hidden>
+          <p><strong>Not on the App Store yet.</strong> Write to <a href="mailto:support@pinplan.it">support@pinplan.it</a> to try it on TestFlight.</p>
+
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc faq">
+
+    <div>
+      <h1>Frequently asked questions</h1>
+      <p class="intro">Can't find your answer? Write to <a href="mailto:support@pinplan.it">support@pinplan.it</a>.</p>
+
+      <details>
+        <summary>What is PinPlan for?</summary>
+        <div class="answer">
+          <p>For keeping a site survey in order. During the visit you put photos, videos and notes at the right spot on the floor plan, and you find them there afterwards. From that material your AI agent writes the report. It is made for architects, engineers and surveyors, and for insurance adjusters, appraisers and energy assessors.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What do I need?</summary>
+        <div class="answer">
+          <p>An iPhone or iPad with iOS 27 / iPadOS 27, and a Mac with macOS 27 if you want to prepare and review projects on a big screen. The iPhone alone is enough for a site visit; the AI agents work through the Mac.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Do I need an account?</summary>
+        <div class="answer">
+          <p>No. There is nothing to sign up for. PinPlan uses the iCloud account already on your devices.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Where are my projects stored?</summary>
+        <div class="answer">
+          <p>On your devices and in your own iCloud Drive, in a "PinPlan" folder. We have no server and never see your projects. iCloud keeps the iPhone, iPad and Mac in step, and the copies are merged pin by pin, so nothing is lost when two devices were edited at the same time.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does it work without a connection?</summary>
+        <div class="answer">
+          <p>Yes. Everything is saved on the device first; iCloud syncs when the connection is back.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Which plans can I use?</summary>
+        <div class="answer">
+          <p>Any PDF, whether exported from another program or scanned from paper. If it has several pages, each page becomes a plan of its own.</p>
+          <p>When a drawing is updated, add the new PDF to the same plan: the earlier one stays, with its photos and notes.</p>
+        </div>
+      </details>
+
+      <details data-faq="mcp">
+        <summary>What is an MCP server, and how do I connect my agent?</summary>
+        <div class="answer">
+          <p>It is the link between PinPlan and your AI assistant, such as Claude or ChatGPT. MCP (Model Context Protocol) is the standard way these assistants read what is in other apps. Without it you would have to upload photos and plans to the chat by hand; with it, the assistant reads plans, pins, photos and notes by itself.</p>
+          <p>You set it up once, on the Mac:</p>
+          <ol>
+            <li>Open PinPlan and choose <strong>PinPlan › Connect AI Agents…</strong> in the menu bar.</li>
+            <li>Click <strong>Add</strong> next to Claude or ChatGPT, and confirm. For other agents, copy the configuration you find there.</li>
+            <li>Ask for what you need in the chat, for example: “Make the photo report of the first floor, two photos per room.”</li>
+          </ol>
+          <p>The agent can compare two versions and tell you what changed, produce photo reports, before/after comparisons and other documents as PDF, and export a project to Excel or CSV. The server runs on your Mac and only reads: it never changes a project.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does the AI see my clients' photos?</summary>
+        <div class="answer">
+          <p>Only what you ask your agent to read, and only the agent you choose. The MCP server runs on your Mac and sends nothing anywhere by itself. If your agent runs on an online AI service, what it reads during that chat goes to that service under its own terms, as with any file you attach to a chat.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I share a project with a colleague?</summary>
+        <div class="answer">
+          <p>Yes. Export it as a <em>.pinplan</em> file and send it however you like; your colleague imports it into PinPlan.</p>
+          <ul>
+            <li><strong>On iPhone and iPad</strong>: touch and hold the project in the list, or open it and tap the three dots, then choose <strong>Share Project</strong>.</li>
+            <li><strong>On the Mac</strong>: with the project open, choose <strong>File › Export Project…</strong></li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary>What happens if I import a project I already have?</summary>
+        <div class="answer">
+          <p>On iPhone and iPad, PinPlan recognises it and asks whether to update your copy. Nothing changes until you confirm.</p>
+          <p>On the Mac, the file opens as a project of its own and your copy stays as it is.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is there a version for Android or Windows?</summary>
+        <div class="answer">
+          <p>No. PinPlan is written for Apple devices only, which is what lets it feel native and sync through iCloud without a server of ours.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How much does it cost?</summary>
+        <div class="answer">
+          <p>Pricing is not decided yet. We will announce it here before the release.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>When can I try it?</summary>
+        <div class="answer">
+          <p>A beta on TestFlight comes before the App Store release. Write to <a href="mailto:support@pinplan.it">support@pinplan.it</a> if you would like to join.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Which languages does it speak?</summary>
+        <div class="answer">
+          <p>The app is in English, French, German, Italian and Spanish. If your device uses another language, the app is in English.</p>
+        </div>
+      </details>
+    </div>
+
+  </article>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot">
+    <a class="brand foot-brand" href="./"><picture><source srcset="assets/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/icon.png" alt="" width="22" height="22"></picture>PinPlan</a>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="faq">FAQ</a>
+      <a href="changelog"><span>Changelog</span></a>
+      <a href="privacy"><span>Privacy</span></a>
+      <a href="mailto:support@pinplan.it">support@pinplan.it</a>
+    </nav>
+  </div>
+  <p class="foot-legal">© <span data-year>2026</span> Giuseppe Frigiola. <span>Apple, iPhone, iPad, Mac and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. ChatGPT, OpenAI and the OpenAI logo are trademarks of OpenAI. Claude is a trademark of Anthropic, PBC.</span>
+
+    </p>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
