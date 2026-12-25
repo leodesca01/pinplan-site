@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PinPlan — photos and notes on the floor plan</title>
+<meta name="description" content="Photos, videos and notes from every visit in one place, right on the floor plan. Then ask your AI agent for the report. Native on iPhone, iPad and Mac, synced through your own iCloud.">
+<link rel="canonical" href="https://pinplan.it/">
+<link rel="alternate" hreflang="de" href="https://pinplan.it/de/">
+<link rel="alternate" hreflang="en" href="https://pinplan.it/">
+<link rel="alternate" hreflang="es" href="https://pinplan.it/es/">
+<link rel="alternate" hreflang="fr" href="https://pinplan.it/fr/">
+<link rel="alternate" hreflang="it" href="https://pinplan.it/it/">
+<link rel="alternate" hreflang="x-default" href="https://pinplan.it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PinPlan">
+<meta property="og:title" content="PinPlan — photos and notes on the floor plan">
+<meta property="og:description" content="Photos, videos and notes from every visit in one place, right on the floor plan. Then ask your AI agent for the report. Native on iPhone, iPad and Mac, synced through your own iCloud.">
+<meta property="og:url" content="https://pinplan.it/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:image" content="https://pinplan.it/assets/social/preview-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PinPlan — photos and notes on the floor plan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PinPlan — photos and notes on the floor plan">
+<meta name="twitter:description" content="Photos, videos and notes from every visit in one place, right on the floor plan. Then ask your AI agent for the report. Native on iPhone, iPad and Mac, synced through your own iCloud.">
+<meta name="twitter:image" content="https://pinplan.it/assets/social/preview-en.png">
+<meta name="twitter:image:alt" content="PinPlan — photos and notes on the floor plan">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="assets/site.css?v=cd9e5de1ea">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://pinplan.it/#app", "name": "PinPlan", "description": "Photos, videos and notes from every visit in one place, right on the floor plan. Then ask your AI agent for the report. Native on iPhone, iPad and Mac, synced through your own iCloud.", "url": "https://pinplan.it/", "image": "https://pinplan.it/assets/icon.png", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS 27, iPadOS 27, macOS 27", "author": {"@type": "Person", "name": "Giuseppe Frigiola"}}, {"@type": "WebSite", "@id": "https://pinplan.it/#site", "name": "PinPlan", "url": "https://pinplan.it/"}]}</script>
+<script>
+document.documentElement.classList.add("js");
+(function () {
+  var asked = (new URLSearchParams(location.search).get("lang") || "").slice(0, 2).toLowerCase();
+  if (["de","es","fr","it"].indexOf(asked) >= 0) location.replace(asked + "/" + location.hash);
+})();
+</script>
+</head>
+<body class="home">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><picture><source srcset="assets/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/icon.png" alt="" width="30" height="30"></picture>PinPlan<span class="tag">beta</span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="navlink" href="faq">FAQ</a>
+      <a class="navlink" href="changelog"><span>Changelog</span></a>
+      <div class="lang-pick">
+        <button class="lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><span class="lang-name" data-code="EN">English</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="lang-menu" id="lang-menu" role="menu" hidden>
+          <a role="menuitem" href="de/" hreflang="de" lang="de">Deutsch</a>
+          <a role="menuitem" href="./" hreflang="en" lang="en" aria-current="true">English</a>
+          <a role="menuitem" href="es/" hreflang="es" lang="es">Español</a>
+          <a role="menuitem" href="fr/" hreflang="fr" lang="fr">Français</a>
+          <a role="menuitem" href="it/" hreflang="it" lang="it">Italiano</a>
+        </div>
+      </div>
+      <div class="download">
+        <button class="store-badge" type="button" aria-expanded="false" aria-controls="dl-nav"><img src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store" width="120" height="40"></button>
+        <div class="download-note" id="dl-nav" hidden>
+          <p><strong>Not on the App Store yet.</strong> Write to <a href="mailto:support@pinplan.it">support@pinplan.it</a> to try it on TestFlight.</p>
+
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero wrap">
+    <div class="hero-text">
+    <h1>
+      <span><span class="faded">Back from the visit,</span> <span class="strong">already <span class="mark under">sorted.<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 12C40 7 92 6 140 8s44 3 57 1"/></svg></span></span></span>
+
+    </h1>
+    <p class="lede">
+      <span>Photos, videos and notes from every site visit in one place, right on the floor plan. No more pictures lost in your camera roll, notes buried in chats and stray sticky notes. And the report? Just ask your AI agent.</span>
+
+    </p>
+    <div class="cta">
+      <div class="download">
+        <button class="store-badge" type="button" aria-expanded="false" aria-controls="dl-hero"><img src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store" width="150" height="50"></button>
+        <div class="download-note" id="dl-hero" hidden>
+          <p><strong>Not on the App Store yet.</strong> Write to <a href="mailto:support@pinplan.it">support@pinplan.it</a> to try it on TestFlight.</p>
+
+        </div>
+      </div>
+      <span class="platforms"><span>For iPhone, iPad and Mac</span></span>
+    </div>
+    </div>
+    <div class="hero-brand" aria-hidden="true">
+      <picture class="hb-icon"><source srcset="assets/icon-large-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/icon-large.webp" alt="" width="640" height="640"></picture>
+      <span class="hb-name">PinPlan</span>
+    </div>
+  </section>
+
+  <section class="demo-section wrap" aria-labelledby="demo-title">
+    <h2 id="demo-title" class="visually-hidden"><span>Example project: refurbishment of an apartment</span></h2>
+    <p class="try-hint">
+      <span class="serif"><span>try it, tap a pin</span></span>
+      <svg viewBox="0 0 46 34" aria-hidden="true"><path class="tail" pathLength="1" d="M3 5c14-2 28 4 31 23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="tip" d="M27 22l7 7 5-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </p>
+    <div class="demo">
+      <div class="sheet plan-card">
+        <div class="plan-top">
+          <span class="plan-name"><span>Apartment 6</span></span>
+          <div class="plan-versions" id="plan-versions" role="group" aria-label="Versions"></div>
+        </div>
+        <div class="plan-paper"><div class="plan-stage" id="plan"></div></div>
+        <noscript><p class="muted"><span>The plan needs JavaScript.</span></p></noscript>
+      </div>
+      <aside class="pin-panel" id="pin-panel" aria-live="polite"></aside>
+      <div class="agent">
+        <div class="agent-top">
+          <span class="agent-with"><span>Your AI agent</span></span>
+          <span class="agent-logos">
+            <img src="assets/logos/claude-ivory.svg" alt="Claude" height="22" class="logo-claude">
+            <span class="logo-chatgpt"><img src="assets/logos/openai-blossom-white.svg" alt="" height="22"><span class="logo-word">ChatGPT</span></span>
+            <img src="assets/logos/mcp-dark.svg" alt="Model Context Protocol" height="22" class="logo-mcp">
+          </span>
+        </div>
+        <p class="agent-q"><span>“Prepare a cost estimate for the works, with quantities taken from the drawings and published UK rates. Attach a reference photo to every item.”</span></p>
+        <ul class="tool-chips" id="agent-calls" aria-label="Tools"></ul>
+        <div class="agent-a" id="agent-a" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="features wrap">
+
+    <section class="feature how" id="how">
+      <div class="feature-text reveal">
+        <h2><span>How it works.</span></h2>
+        <ol class="how-steps">
+          <li><button type="button" class="how-step"><strong><span>Add the floor plan</span></strong><span class="how-text"><span>A PDF saved on your device or in the cloud.</span></span></button></li>
+          <li><button type="button" class="how-step"><strong><span>Place a pin</span></strong><span class="how-text"><span>One for each room or spot to document.</span></span></button></li>
+          <li><button type="button" class="how-step"><strong><span>Add photos, videos, and notes</span></strong><span class="how-text"><span>Open the pin: whatever you add stays with that spot.</span></span></button></li>
+        </ol>
+      </div>
+      <figure class="fig how-phone">
+        <div class="how-device">
+          <video class="how-video" aria-label="The three steps in the iPhone app" src="assets/how/how-en.mp4" poster="assets/how/how-en.webp" data-steps="0 7.9 14.4" width="600" height="1304" muted playsinline controls preload="none"></video>
+
+          <img class="how-frame" src="assets/how/iphone-frame.webp" alt="" width="675" height="1380" loading="lazy">
+        </div>
+        <button type="button" class="how-pause" aria-label="Pause the video" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="is-pause" d="M8 5.5v13M16 5.5v13"/><path class="is-play" d="M8.5 5.5v13l10-6.5z"/></svg></button>
+      </figure>
+    </section>
+
+    <section class="feature">
+      <div class="feature-text reveal">
+        <h2><span>Made for iPhone, iPad and&nbsp;Mac.</span></h2>
+        <p>Written in Swift, using only Apple’s own frameworks. <strong>Prepare the plans on the Mac, take the photos with the iPhone, review it all on the iPad.</strong> It behaves like the apps that came with your devices, because it is built the same way.</p>
+
+        <p><strong>Optimized for iPhone Duo.</strong> Unfolded, it shows the photos next to the plan.</p>
+
+      </div>
+      <figure class="fig devices" aria-hidden="true">
+        <img class="dev mac" src="assets/shots/mac-timeline-en.webp" alt="" loading="lazy">
+        <img class="dev ipad" src="assets/shots/ipad-plan-en.webp" alt="" loading="lazy">
+        <img class="dev duo" src="assets/shots/iphone-duo-plan-en.webp" alt="" loading="lazy">
+        <img class="dev iphone" src="assets/shots/iphone-pin-en.webp" alt="" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="feature">
+      <div class="feature-text reveal">
+        <h2><span>Synced through your own iCloud.</span></h2>
+        <p>No account to create and no server of ours in between. Projects live in <strong>your iCloud Drive</strong> and merge pin by pin, so the iPhone you carry and the Mac on your desk always agree, even when both were edited offline.</p>
+
+      </div>
+      <figure class="fig sheet" aria-hidden="true">
+        <svg class="sync" id="sync" viewBox="0 0 400 300">
+          <path id="sync-path" d="M88 98C90 62 140 58 200 64S292 62 293 98" fill="none" stroke="var(--ink-3)" stroke-width="1.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+          <path class="ink fill-sheet" d="M179 88H224A15.5 15.5 0 1 0 216.88 58.73A18.5 18.5 0 0 0 180.5 63.09A12.5 12.5 0 1 0 179 88Z"/>
+
+          <rect class="ink fill-sheet" x="46" y="104" width="84" height="170" rx="17"/>
+          <rect x="75" y="112" width="26" height="8" rx="4" fill="var(--ink)"/>
+          <rect class="mini-paper" x="52" y="160" width="72" height="72" rx="2"/>
+          <g class="plan-mini">
+            <rect x="58" y="168" width="60" height="56" rx="1"/>
+            <path d="M58 190H118M58 200H118M78 168V190M98 168V190M88 200V224"/>
+          </g>
+          <rect x="62" y="176" width="13" height="7" rx="1.6" fill="#34c759"/><circle cx="75" cy="176" r="2.4" fill="#007aff"/>
+          <rect x="100" y="208" width="13" height="7" rx="1.6" fill="#34c759"/><circle cx="113" cy="208" r="2.4" fill="#007aff"/>
+          <g id="sync-phone"><rect x="65" y="208" width="13" height="7" rx="1.6" fill="#007aff"/><circle cx="78" cy="208" r="2.4" fill="#007aff"/></g>
+
+          <rect class="ink fill-sheet" x="212" y="104" width="162" height="106" rx="8"/>
+          <path class="ink fill-sheet" d="M198 214H388l-5 7H203Z"/>
+          <rect class="mini-paper" x="252" y="112" width="80" height="94"/>
+          <g class="plan-mini">
+            <path d="M226 124H246M226 132H242M226 140H246M226 148H240"/>
+            <rect x="258" y="138" width="68" height="50" rx="1"/>
+            <path d="M258 158H326M258 166H326M281 138V158M304 138V158M292 166V188"/>
+            <path d="M252 116V202M332 116V202"/>
+          </g>
+          <rect x="338" y="122" width="14" height="14" rx="2.5" class="thumb"/><rect x="355" y="122" width="14" height="14" rx="2.5" class="thumb"/>
+          <rect x="338" y="139" width="14" height="14" rx="2.5" class="thumb"/><rect x="355" y="139" width="14" height="14" rx="2.5" class="thumb"/>
+          <rect x="262" y="144" width="13" height="7" rx="1.6" fill="#34c759"/><circle cx="275" cy="144" r="2.4" fill="#007aff"/>
+          <rect x="307" y="173" width="13" height="7" rx="1.6" fill="#007aff"/><circle cx="320" cy="173" r="2.4" fill="#007aff"/>
+          <g id="sync-mac"><rect x="286" y="144" width="13" height="7" rx="1.6" fill="#ffcc00"/><circle cx="299" cy="144" r="2.4" fill="#007aff"/></g>
+
+          <g id="sync-up" opacity="0"><rect x="-10" y="-5" width="20" height="10" rx="2.5" fill="#ffcc00"/><circle cx="10" cy="-5" r="3.4" fill="#007aff"/></g>
+          <g id="sync-down" opacity="0"><rect x="-10" y="-5" width="20" height="10" rx="2.5" fill="#007aff"/><circle cx="10" cy="-5" r="3.4" fill="#007aff" stroke="var(--sheet)" stroke-width="1.2"/></g>
+        </svg>
+      </figure>
+    </section>
+
+    <section class="feature">
+      <div class="feature-text reveal">
+        <h2><span>Your AI agent writes the report.</span></h2>
+        <p>No photos to copy and paste, no rooms to describe, no plan to explain: <strong>your agent reads it all straight from PinPlan</strong>. Just ask.</p>
+
+        <p>PinPlan for Mac includes an MCP server for Claude, ChatGPT and other AI agents. They produce photo reports, before-and-after comparisons, cost estimates and other documents, as PDF. The server only reads: it never changes a project. <a href="faq#mcp">What is an MCP server, and how do I connect it?</a></p>
+
+        <div class="examples">
+          <p><span>Sample documents</span></p>
+          <a class="example" href="assets/report/concealed-services-record.pdf" target="_blank" rel="noopener"><img src="assets/report/services-1-en.webp" alt="" width="640" height="906" loading="lazy"><span><b>Concealed services record</b><small>Service routes reconstructed from progress photos</small><small>PDF, 5 pages</small></span></a>
+          <a class="example" href="assets/report/cost-estimate-bill-of-quantities.pdf" target="_blank" rel="noopener"><img src="assets/report/estimate-1-en.webp" alt="" width="640" height="906" loading="lazy"><span><b>Cost estimate with bill of quantities</b><small>Quantities from the drawings, published UK rates</small><small>PDF, 5 pages</small></span></a>
+
+        </div>
+        <p class="works-with"><span><span>Works with</span></span>
+          <picture><source srcset="assets/logos/claude-ivory.svg" media="(prefers-color-scheme: dark)"><img src="assets/logos/claude-slate.svg" alt="Claude" height="24"></picture>
+          <span class="logo-chatgpt"><picture><source srcset="assets/logos/openai-blossom-white.svg" media="(prefers-color-scheme: dark)"><img src="assets/logos/openai-blossom-black.svg" alt="" height="24"></picture><span class="logo-word">ChatGPT</span></span>
+          <span class="any-client"><span><span>and any client for</span></span>
+            <picture><source srcset="assets/logos/mcp-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/logos/mcp-light.svg" alt="Model Context Protocol" height="30"></picture></span>
+        </p>
+      </div>
+      <figure class="fig sheet report-fig" aria-hidden="true">
+        <div class="mini-chat">
+          <p class="mini-q"><span>Map the concealed services on the plan, from the progress photos.</span></p>
+          <ul class="tool-chips">
+            <li class="done"><i class="ic ic-photo"></i><span>42 progress photos</span></li>
+            <li class="done"><i class="ic ic-web"></i><span>Manufacturer’s manual</span></li>
+            <li class="done"><i class="ic ic-doc"></i><span>PDF · 5 pages</span></li>
+          </ul>
+        </div>
+        <div class="pages">
+          <img class="pg pg3" src="assets/report/services-3-en.webp" alt="" loading="lazy" width="640" height="906">
+          <img class="pg pg2" src="assets/report/services-2-en.webp" alt="" loading="lazy" width="640" height="906">
+          <img class="pg pg1" src="assets/report/services-1-en.webp" alt="" loading="lazy" width="640" height="906">
+        </div>
+      </figure>
+    </section>
+
+    <section class="feature">
+      <div class="feature-text reveal">
+        <h2><span>Private by design.</span></h2>
+        <p>Your clients' photos and plans stay on your devices and in your iCloud Drive. <strong>We collect no data</strong>: no account, no server of ours, no analytics, no ads. <a href="privacy">Privacy policy</a></p>
+
+      </div>
+      <figure class="fig sheet privacy" aria-hidden="true">
+        <ul class="nope">
+          <li><span>Account</span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path pathLength="1" d="M2 12C30 9 62 13 98 8"/></svg></li>
+          <li><span>Our servers</span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path pathLength="1" d="M2 9C34 13 66 8 98 12"/></svg></li>
+          <li><span>Analytics</span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path pathLength="1" d="M2 11C28 8 70 14 98 10"/></svg></li>
+          <li><span>Ads</span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path pathLength="1" d="M2 10C36 12 64 8 98 11"/></svg></li>
+          <li class="yes"><span>Your iCloud</span></li>
+        </ul>
+      </figure>
+    </section>
+
+    <section class="feature">
+      <div class="feature-text reveal">
+        <h2><span>Every plan keeps its versions.</span></h2>
+        <p>When a plan changes, add the new version: the earlier ones stay, each with its own pins. Browse them on a calendar, and <strong>ask your agent what changed</strong> between two of them, pin by pin.</p>
+
+        <p>Within a version every photo keeps its own date, so <strong>each site visit stays on record</strong>: nine, in this example, while the works were under way.</p>
+
+      </div>
+      <figure class="fig sheet versions" id="versions">
+        <div class="vstack" aria-hidden="true">
+          <div class="vsheet" data-depth="2"><img src="assets/demo/plan-v1-en.webp" alt="" loading="lazy"><span class="chip">V1</span></div>
+          <div class="vsheet" data-depth="1"><img src="assets/demo/plan-v2-en.webp" alt="" loading="lazy"><span class="chip">V2</span></div>
+          <div class="vsheet" data-depth="0"><img src="assets/demo/plan-v3-en.webp" alt="" loading="lazy"><span class="chip">V3</span></div>
+        </div>
+        <div class="tl">
+          <div class="tl-months" aria-hidden="true"><span style="left:0.00%"><span>Mar</span></span><span style="left:10.13%"><span>Apr</span></span><span style="left:19.93%"><span>May</span></span><span style="left:30.07%"><span>Jun</span></span><span style="left:39.87%"><span>Jul</span></span><span style="left:50.00%"><span>Aug</span></span><span style="left:60.13%"><span>Sep</span></span><span style="left:69.93%"><span>Oct</span></span><span style="left:80.07%"><span>Nov</span></span><span style="left:89.87%"><span>Dec</span></span></div>
+          <div class="tl-row">
+            <button type="button" class="tl-bar past" aria-pressed="false" style="left:2.61%;width:calc(20.59% - 3px)"><b>V1</b><span><span>9 Mar</span></span></button>
+            <button type="button" class="tl-bar past" aria-pressed="false" style="left:23.20%;width:calc(47.06% - 3px)"><b>V2</b><span><span>11 May</span></span></button>
+            <button type="button" class="tl-bar past" aria-pressed="true" style="left:70.26%;width:calc(24.18% - 3px)"><b>V3</b><span><span>2 Oct</span></span></button>
+            <div class="tl-visits" aria-hidden="true"><i style="left:7.52%"></i><i style="left:13.40%"></i><i style="left:24.18%"></i><i style="left:26.47%"></i><i style="left:30.39%"></i><i style="left:33.33%"></i><i style="left:33.99%"></i><i style="left:36.93%"></i><i style="left:37.58%"></i><i style="left:42.16%"></i><i style="left:43.46%"></i><i style="left:70.59%"></i><i style="left:84.31%"></i></div>
+            <i class="tl-today" style="left:94.44%" aria-hidden="true"><span>Today</span></i>
+          </div>
+        </div>
+      </figure>
+    </section>
+
+  </div>
+
+  <section class="closing wrap reveal">
+    <h2><span><span class="faded">Take it along</span> on your next site visit.</span></h2>
+    <div class="cta">
+      <div class="download">
+        <button class="store-badge" type="button" aria-expanded="false" aria-controls="dl-end"><img src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store" width="150" height="50"></button>
+        <div class="download-note" id="dl-end" hidden>
+          <p><strong>Not on the App Store yet.</strong> Write to <a href="mailto:support@pinplan.it">support@pinplan.it</a> to try it on TestFlight.</p>
+
+        </div>
+      </div>
+      <a class="btn btn-ghost" href="faq">FAQ</a>
+      <a class="btn btn-ghost" href="changelog"><span>Changelog</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot">
+    <a class="brand foot-brand" href="./"><picture><source srcset="assets/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/icon.png" alt="" width="22" height="22"></picture>PinPlan</a>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="faq">FAQ</a>
+      <a href="changelog"><span>Changelog</span></a>
+      <a href="privacy"><span>Privacy</span></a>
+      <a href="mailto:support@pinplan.it">support@pinplan.it</a>
+    </nav>
+  </div>
+  <p class="foot-legal">© <span data-year>2026</span> Giuseppe Frigiola. <span>Apple, iPhone, iPad, Mac and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. ChatGPT, OpenAI and the OpenAI logo are trademarks of OpenAI. Claude is a trademark of Anthropic, PBC.</span>
+
+    </p>
+</footer>
+
+<script src="assets/site.js?v=ca475dfc1c"></script>
+<script src="assets/demo/data.js?v=968098c0ba"></script>
+<script src="assets/demo.js?v=05e0ebcd3c"></script>
+</body>
+</html>
